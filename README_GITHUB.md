@@ -80,8 +80,8 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/plant-ai-system.git
-cd plant-ai-system
+git clone https://github.com/ghyuiop479/plantai.git
+cd plantai
 
 # Install dependencies
 npm install
@@ -246,6 +246,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **⭐ Star this repository if you found it helpful!**
 
-[Report Bug](https://github.com/yourusername/plant-ai-system/issues) • [Request Feature](https://github.com/yourusername/plant-ai-system/issues) • [Documentation](https://github.com/yourusername/plant-ai-system/wiki)
+[Report Bug](https://github.com/ghyuiop479/plantai/issues) • [Request Feature](https://github.com/ghyuiop479/plantai/issues) • [Documentation](https://github.com/ghyuiop479/plantai/wiki)
 
 </div>
